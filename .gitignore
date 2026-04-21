@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment files
-.env
 
 # Build outputs
 dist/
@@ -13,7 +12,6 @@ build/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 
 # Logs
@@ -24,3 +22,4 @@ npm-debug.log*
 dns_result.json
 dns_txt.json
 test-results.txt
+config.bat
